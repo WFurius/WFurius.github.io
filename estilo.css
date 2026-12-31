@@ -1,0 +1,20 @@
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:#0e0b16;color:#f3eefc;color-scheme:dark;font:17px/1.6 "Nunito Sans","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}a{color:#f2b155}
+nav,section,footer{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1160px;margin:auto}
+nav .in{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;padding:16px 0}nav a{color:#d5cbe8;text-decoration:none;padding:10px 0}nav a:first-child{margin-right:auto}nav img{width:104px}nav a:hover{color:#fff}
+section{padding-top:clamp(36px,5vw,72px);padding-bottom:clamp(36px,5vw,72px)}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.06;margin:0 0 18px;max-width:17ch;text-wrap:balance}h2{font-size:clamp(26px,3.2vw,36px);line-height:1.12;margin:0 0 14px;text-wrap:balance}h3{font-size:19px;margin:0 0 4px}p{margin:0 0 14px;max-width:66ch}
+.hero{padding-top:20px}.hero p{font-size:19px;color:#d5cbe8;max-width:56ch}.hero img{margin-top:34px;border-radius:14px;width:100%}
+.b{display:inline-block;background:#f2b155;color:#1b1206;font-weight:800;text-decoration:none;padding:13px 24px;border-radius:10px;margin:6px 12px 6px 0}.b.c{background:#2c2440;color:#fff}.b:hover{filter:brightness(1.1)}
+:focus-visible{outline:3px solid #19f0ff;outline-offset:3px}
+.n,.hero .n{font-size:14px;color:#a99dc2;margin-top:10px}.lil{background:#2a2140}.lar{background:#f2b155;color:#1b1206}.lar a{color:#1b1206}
+.g{display:grid;gap:clamp(24px,4vw,56px);align-items:center;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.g img{border-radius:12px}
+ul{padding-left:20px;margin:0 0 14px}li{margin:7px 0;max-width:66ch}
+.f{list-style:none;padding:0;margin:0}.f li{padding:13px 0;border-bottom:1px solid #46395f;font-size:20px;max-width:none}
+.p{width:min(300px,100%)}
+.t{display:grid;gap:28px;grid-template-columns:repeat(3,minmax(0,1fr))}.t p{margin:0}
+footer{background:#08060e;color:#a99dc2;font-size:14px;padding-top:32px;padding-bottom:40px}footer p{max-width:90ch}footer a{margin-right:18px;display:inline-block;padding:8px 0}
+.doc{max-width:760px}.doc h2{font-size:23px;margin-top:34px}
+@media(max-width:760px){.g,.t{grid-template-columns:minmax(0,1fr)}}
